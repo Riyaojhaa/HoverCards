@@ -1,0 +1,75 @@
+.mini-card {
+    width: 350px;
+    height: 280px;
+    background: #2e2e2e;
+    color: #fff;
+    padding: 1rem;
+    border-radius: 12px;
+box-shadow: 0 8px 20px rgba(0, 0, 0, 0.6);
+    position: relative;
+    z-index: 0.5;
+    margin-left: -120px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.4s ease, filter 0.4s ease;
+    transform-origin: top right;
+}
+
+.mini-card:first-child {
+    margin-left: 0;
+}
+
+.mini-card:hover {
+    transform: translateX(-60px) rotate(2.0deg) scale(1.02);
+    z-index: 4;
+    filter: brightness(1.05);
+    box-shadow: -10px 0 25px rgba(255, 90, 50, 0.5),
+        0 10px 25px rgba(0, 0, 0, 0.45);
+}
+.mini-card:hover~.mini-card {
+    transform: translateX(75px);
+    filter: brightness(0.75);
+    z-index: 1;
+}
+
+.round-image-container {
+    position: absolute;
+    top: -20px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.round-image {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #fff;
+    border: none;
+
+}
+
+.card {
+    border: none !important;
+    background: #3a3939;
+    color: #fff;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card.shadow-sm {
+    box-shadow: -18px 0px 15px -5px rgba(0, 0, 0, 0.8) !important;
+}
+
+.card h5 {
+    color: #fff;
+    font-weight: 400;
+}
+
+.card p {
+    color: #aaa;
+}
+
+.card .text-warning {
+    color: #ff6f00 !important;
+  
+}
+
